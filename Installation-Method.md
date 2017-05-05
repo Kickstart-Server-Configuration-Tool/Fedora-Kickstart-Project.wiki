@@ -1,11 +1,12 @@
-### Installation Method
 
 The Installation Method screen allows user to choose whether to perform a new installation or an upgrade. 
     
-If user choose upgrade, the Partition Information and Package Selection options are disabled and allows to configure- Basic configuration, Boot Loader Options, Network Configuration, Pre and Post installation script. New installation allow all configuration which disabled in upgrade.  
+If user choose upgrade, the Partition Information and Package Selection options are disabled and allows 
+to configure- Basic configuration, Boot Loader Options, Network Configuration, Pre and Post installation 
+script. New installation allow all configuration which disabled in upgrade.  
  
 Both new installation and upgrade allows installation source to choose type of installation and upgrade from following options:
-* __DVD__ - Choose this option to install or upgrade from the Red Hat Enterprise Linux DVD.
++ __DVD__ - Choose this option to install or upgrade from the Red Hat Enterprise Linux DVD.
 * __NFS__ - Choose this option to install or upgrade from an NFS shared directory. It has two field NFS server and NFS directory, NFS server contain a fully-qualified domain name or IP address. NFS directory contain the name of the NFS directory that contains the variant directory of the installation tree. 
 ****************For example,****************
  If the NFS server contains the directory /mirrors/redhat/i386/Server/, enter /mirrors/redhat/i386/ for the NFS directory.
