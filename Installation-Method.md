@@ -19,3 +19,5 @@ If the HTTP server contains the directory /mirrors/redhat/i386/Server/, enter /m
 * __Hard Drive__ - Choose this option to install or upgrade from a hard drive. Hard drive installations require the use of ISO images. Enter the hard drive partition that contains the ISO images (for example, /dev/hda1) in the Hard Drive Partition text box. Enter the directory that contains the ISO images in the Hard Drive Directory text box.
 
 ![Image of Installation Configuration](https://github.com/Kickstart-Server-Configuration-Tool/Fedora-Kickstart-Project/blob/master/Component%20Images/2.Installation%20Configuration.png?raw=true "Installation Configuration")
+
+[Next Page .....](https://github.com/Kickstart-Server-Configuration-Tool/Fedora-Kickstart-Project/wiki/Boot-Loader-Configuration)
