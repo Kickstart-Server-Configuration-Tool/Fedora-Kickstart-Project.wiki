@@ -1,1 +1,1 @@
- 
+ > Copyright © 2016-2017 Fedora Kickstart Project
