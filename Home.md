@@ -52,7 +52,7 @@ Manual installation of operating system is difficult task for large number of sy
 )
 
 
-[Next Page ......](https://github.com/Kickstart-Server-Configuration-Tool/Fedora-Kickstart-Project/wiki/Functional-Requirements-(Basic-Configuration))
+[Next Page ......](https://github.com/Kickstart-Server-Configuration-Tool/Fedora-Kickstart-Project/wiki/Basic-Configuration)
 
 
 
