@@ -51,3 +51,9 @@ Manual installation of operating system is difficult task for large number of sy
 ](http://ajayparatmandali.pythonanywhere.com/
 )
 
+
+[https://github.com/Kickstart-Server-Configuration-Tool/Fedora-Kickstart-Project/wiki/Functional-Requirements-(Basic-Configuration)](Next Page ......)
+
+
+
+
